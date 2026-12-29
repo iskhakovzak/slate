@@ -1,5 +1,11 @@
 # slate
 
+## 0.148.5
+
+### Patch Changes
+
+- [#6473](https://github.com/ianstormtaylor/slate/pull/6473) [`71ffebd`](https://github.com/ianstormtaylor/slate/commit/71ffebd39e68010cfd2f352e5220580aebb73d16) Thanks [@Bembaby](https://github.com/Bembaby)! - Fix `Transforms.mergeNodes` throwing or leaving an extra empty block when a selection starts in the only image in a quote and ends in the next paragraph.
+
 ## 0.148.4
 
 ### Patch Changes
